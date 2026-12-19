@@ -1,0 +1,20 @@
+{
+  "name": "authorized-partner-signup-automation",
+  "version": "1.0.0",
+  "description": "End-to-end automation of the Authorized Partner agency signup flow (Playwright + JavaScript)",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "make:report": "node scripts/make_test_report.js",
+    "signup": "playwright test --headed && node scripts/make_test_report.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
